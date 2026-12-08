@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "SonarSource/sonarqube-github-c-cpp",
+    "synced_tag": "v2.1.0",
+    "synced_commit": "e51317d858d1117fe6c451aa441841cb3e3ff358",
+    "archived": true
+  }
+}
